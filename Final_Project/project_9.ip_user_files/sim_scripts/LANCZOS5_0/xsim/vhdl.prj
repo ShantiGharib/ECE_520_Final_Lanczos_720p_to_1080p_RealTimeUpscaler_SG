@@ -1,0 +1,12 @@
+vhdl2008 xil_defaultlib  \
+"../../../ip/LANCZOS5_0/src/pixel_data_type copy.vhd" \
+"../../../ip/LANCZOS5_0/src/buffer_ram_interfacer.vhd" \
+"../../../ip/LANCZOS5_0/src/lanczos_sum.vhd" \
+"../../../ip/LANCZOS5_0/src/frame_row_buffer_1280_720_1920_1080 copy.vhd" \
+"../../../ip/LANCZOS5_0/src/LANCZOS.vhd" \
+
+vhdl xil_defaultlib  \
+"../../../ip/LANCZOS5_0/sim/LANCZOS5_0.vhd" \
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,40 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Addressing View_Layers":"/reset_rtl_0_1:false|/clk_wiz_1_clk_out1:false|/clk_wiz_clk_out1:false|/reset_rtl_1:false|/sys_clock_1:false|",
+   "Addressing View_ScaleFactor":"0.8",
+   "Addressing View_TopLeft":"-440,-11",
+   "Color Coded_Layers":"/reset_rtl_0_1:true|/clk_wiz_1_clk_out1:true|/clk_wiz_clk_out1:true|/reset_rtl_1:true|/sys_clock_1:true|/dvi2rgb_0_PixelClk:true|",
+   "Color Coded_ScaleFactor":"1.00581",
+   "Color Coded_TopLeft":"-302,3",
+   "Default View_ScaleFactor":"1.25",
+   "Default View_TopLeft":"-149,-423",
+   "Display-PortTypeClock":"true",
+   "Display-PortTypeReset":"true",
+   "ExpandedHierarchyInLayout":"",
+   "Grouping and No Loops_ScaleFactor":"0.977401",
+   "Grouping and No Loops_TopLeft":"-317,3",
+   "Interfaces View_Layers":"/reset_rtl_0_1:false|/clk_wiz_1_clk_out1:false|/clk_wiz_clk_out1:false|/reset_rtl_1:false|/sys_clock_1:false|/dvi2rgb_0_PixelClk:false|",
+   "Interfaces View_ScaleFactor":"1.25",
+   "Interfaces View_TopLeft":"-271,-18",
+   "No Loops_ScaleFactor":"0.977401",
+   "No Loops_TopLeft":"-317,3",
+   "Reduced Jogs_Layers":"/reset_rtl_0_1:true|/clk_wiz_1_clk_out1:true|/clk_wiz_clk_out1:true|/reset_rtl_1:true|/sys_clock_1:true|",
+   "Reduced Jogs_ScaleFactor":"0.977401",
+   "Reduced Jogs_TopLeft":"-317,3",
+   "guistr":"# # String gsaved with Nlview 7.5.8 2022-09-21 7111 VDI=41 GEI=38 GUI=JA:10.0
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 2 -x 400 -y -200 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 2 -x 400 -y -170 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 1 -x 190 -y -140 -defaultsOSRD
+preplace netloc processing_system7_0_DDR 1 1 1 370J -200n
+preplace netloc processing_system7_0_FIXED_IO 1 1 1 NJ -170
+levelinfo -pg 1 0 190 400
+pagesize -pg 1 -db -bbox -sgen 0 -250 510 200
+"
+}
+{
+   "da_axi4_cnt":"2",
+   "da_board_cnt":"16",
+   "da_clkrst_cnt":"13",
+   "da_ps7_cnt":"3"
+}

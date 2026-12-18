@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="frame_buffer_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="frame_buffer_tb" />
+            <top_module name="pixel_data_type_copy" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000000 ms"></ZoomStartTime>
+      <ZoomEndTime time="32.862650834 ms"></ZoomEndTime>
+      <Cursor1Time time="1.547156702 ms"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="472"></NameColumnWidth>
+      <ValueColumnWidth column_width="107"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="54" />
+   <wvobject fp_name="/frame_buffer_tb/clk_1080" type="logic">
+      <obj_property name="ElementShortName">clk_1080</obj_property>
+      <obj_property name="ObjectShortName">clk_1080</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/clk_720" type="logic">
+      <obj_property name="ElementShortName">clk_720</obj_property>
+      <obj_property name="ObjectShortName">clk_720</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="vbus3136" type="vbus">
+      <obj_property name="label">incoming pixel red</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[23]" type="logic">
+         <obj_property name="ElementShortName">[23]</obj_property>
+         <obj_property name="ObjectShortName">[23]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[22]" type="logic">
+         <obj_property name="ElementShortName">[22]</obj_property>
+         <obj_property name="ObjectShortName">[22]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[21]" type="logic">
+         <obj_property name="ElementShortName">[21]</obj_property>
+         <obj_property name="ObjectShortName">[21]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[20]" type="logic">
+         <obj_property name="ElementShortName">[20]</obj_property>
+         <obj_property name="ObjectShortName">[20]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[19]" type="logic">
+         <obj_property name="ElementShortName">[19]</obj_property>
+         <obj_property name="ObjectShortName">[19]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[18]" type="logic">
+         <obj_property name="ElementShortName">[18]</obj_property>
+         <obj_property name="ObjectShortName">[18]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[17]" type="logic">
+         <obj_property name="ElementShortName">[17]</obj_property>
+         <obj_property name="ObjectShortName">[17]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[16]" type="logic">
+         <obj_property name="ElementShortName">[16]</obj_property>
+         <obj_property name="ObjectShortName">[16]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="vbus3146" type="vbus">
+      <obj_property name="label">incoming pixel green</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[15]" type="logic">
+         <obj_property name="ElementShortName">[15]</obj_property>
+         <obj_property name="ObjectShortName">[15]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[14]" type="logic">
+         <obj_property name="ElementShortName">[14]</obj_property>
+         <obj_property name="ObjectShortName">[14]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[13]" type="logic">
+         <obj_property name="ElementShortName">[13]</obj_property>
+         <obj_property name="ObjectShortName">[13]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[12]" type="logic">
+         <obj_property name="ElementShortName">[12]</obj_property>
+         <obj_property name="ObjectShortName">[12]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[11]" type="logic">
+         <obj_property name="ElementShortName">[11]</obj_property>
+         <obj_property name="ObjectShortName">[11]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[10]" type="logic">
+         <obj_property name="ElementShortName">[10]</obj_property>
+         <obj_property name="ObjectShortName">[10]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[9]" type="logic">
+         <obj_property name="ElementShortName">[9]</obj_property>
+         <obj_property name="ObjectShortName">[9]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[8]" type="logic">
+         <obj_property name="ElementShortName">[8]</obj_property>
+         <obj_property name="ObjectShortName">[8]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="vbus3156" type="vbus">
+      <obj_property name="label">incoming pixel blue</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[7]" type="logic">
+         <obj_property name="ElementShortName">[7]</obj_property>
+         <obj_property name="ObjectShortName">[7]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[6]" type="logic">
+         <obj_property name="ElementShortName">[6]</obj_property>
+         <obj_property name="ObjectShortName">[6]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[5]" type="logic">
+         <obj_property name="ElementShortName">[5]</obj_property>
+         <obj_property name="ObjectShortName">[5]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[4]" type="logic">
+         <obj_property name="ElementShortName">[4]</obj_property>
+         <obj_property name="ObjectShortName">[4]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[3]" type="logic">
+         <obj_property name="ElementShortName">[3]</obj_property>
+         <obj_property name="ObjectShortName">[3]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[2]" type="logic">
+         <obj_property name="ElementShortName">[2]</obj_property>
+         <obj_property name="ObjectShortName">[2]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[1]" type="logic">
+         <obj_property name="ElementShortName">[1]</obj_property>
+         <obj_property name="ObjectShortName">[1]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/incoming_pixel[0]" type="logic">
+         <obj_property name="ElementShortName">[0]</obj_property>
+         <obj_property name="ObjectShortName">[0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/vid_pVDE_in" type="logic">
+      <obj_property name="ElementShortName">vid_pVDE_in</obj_property>
+      <obj_property name="ObjectShortName">vid_pVDE_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/vid_pVDE_out" type="logic">
+      <obj_property name="ElementShortName">vid_pVDE_out</obj_property>
+      <obj_property name="ObjectShortName">vid_pVDE_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/vid_pHSync_out" type="logic">
+      <obj_property name="ElementShortName">vid_pHSync_out</obj_property>
+      <obj_property name="ObjectShortName">vid_pHSync_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/vid_pVSync_out" type="logic">
+      <obj_property name="ElementShortName">vid_pVSync_out</obj_property>
+      <obj_property name="ObjectShortName">vid_pVSync_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/outgoing_pixel" type="array">
+      <obj_property name="ElementShortName">outgoing_pixel[23:0]</obj_property>
+      <obj_property name="ObjectShortName">outgoing_pixel[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/CLK_1080_PERIOD" type="other">
+      <obj_property name="ElementShortName">CLK_1080_PERIOD</obj_property>
+      <obj_property name="ObjectShortName">CLK_1080_PERIOD</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/CLK_720_PERIOD" type="other">
+      <obj_property name="ElementShortName">CLK_720_PERIOD</obj_property>
+      <obj_property name="ObjectShortName">CLK_720_PERIOD</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/clk_read" type="logic">
+      <obj_property name="ElementShortName">clk_read</obj_property>
+      <obj_property name="ObjectShortName">clk_read</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/clk_write" type="logic">
+      <obj_property name="ElementShortName">clk_write</obj_property>
+      <obj_property name="ObjectShortName">clk_write</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/incoming_pixel" type="array">
+      <obj_property name="ElementShortName">incoming_pixel[23:0]</obj_property>
+      <obj_property name="ObjectShortName">incoming_pixel[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/vid_pVDE_in" type="logic">
+      <obj_property name="ElementShortName">vid_pVDE_in</obj_property>
+      <obj_property name="ObjectShortName">vid_pVDE_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/vid_pVDE_out" type="logic">
+      <obj_property name="ElementShortName">vid_pVDE_out</obj_property>
+      <obj_property name="ObjectShortName">vid_pVDE_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/vid_pHSync_out" type="logic">
+      <obj_property name="ElementShortName">vid_pHSync_out</obj_property>
+      <obj_property name="ObjectShortName">vid_pHSync_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/vid_pVSync_out" type="logic">
+      <obj_property name="ElementShortName">vid_pVSync_out</obj_property>
+      <obj_property name="ObjectShortName">vid_pVSync_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/outgoing_pixel" type="array">
+      <obj_property name="ElementShortName">outgoing_pixel[23:0]</obj_property>
+      <obj_property name="ObjectShortName">outgoing_pixel[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/rows_buffer" type="array">
+      <obj_property name="ElementShortName">rows_buffer[0:5][0:5][0:2][7:0]</obj_property>
+      <obj_property name="ObjectShortName">rows_buffer[0:5][0:5][0:2][7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/pixel_col_in" type="other">
+      <obj_property name="ElementShortName">pixel_col_in</obj_property>
+      <obj_property name="ObjectShortName">pixel_col_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/pixel_row_in" type="other">
+      <obj_property name="ElementShortName">pixel_row_in</obj_property>
+      <obj_property name="ObjectShortName">pixel_row_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/buffer_ram_interfacer_dout" type="array">
+      <obj_property name="ElementShortName">buffer_ram_interfacer_dout[0:143]</obj_property>
+      <obj_property name="ObjectShortName">buffer_ram_interfacer_dout[0:143]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/buffer_col_transposed" type="array">
+      <obj_property name="ElementShortName">buffer_col_transposed[0:0][0:5][0:2][7:0]</obj_property>
+      <obj_property name="ObjectShortName">buffer_col_transposed[0:0][0:5][0:2][7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/bram_wr_start" type="logic">
+      <obj_property name="ElementShortName">bram_wr_start</obj_property>
+      <obj_property name="ObjectShortName">bram_wr_start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/bram_wr_en" type="array">
+      <obj_property name="ElementShortName">bram_wr_en[20:0]</obj_property>
+      <obj_property name="ObjectShortName">bram_wr_en[20:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/bram_din" type="array">
+      <obj_property name="ElementShortName">bram_din[167:0]</obj_property>
+      <obj_property name="ObjectShortName">bram_din[167:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/bram_read_en" type="logic">
+      <obj_property name="ElementShortName">bram_read_en</obj_property>
+      <obj_property name="ObjectShortName">bram_read_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/bram_read_addr" type="array">
+      <obj_property name="ElementShortName">bram_read_addr[10:0]</obj_property>
+      <obj_property name="ObjectShortName">bram_read_addr[10:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/bram_dout" type="array">
+      <obj_property name="ElementShortName">bram_dout[167:0]</obj_property>
+      <obj_property name="ObjectShortName">bram_dout[167:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/result_R" type="array">
+      <obj_property name="ElementShortName">result_R[7:0]</obj_property>
+      <obj_property name="ObjectShortName">result_R[7:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/result_G" type="array">
+      <obj_property name="ElementShortName">result_G[7:0]</obj_property>
+      <obj_property name="ObjectShortName">result_G[7:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/result_B" type="array">
+      <obj_property name="ElementShortName">result_B[7:0]</obj_property>
+      <obj_property name="ObjectShortName">result_B[7:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/target_row" type="other">
+      <obj_property name="ElementShortName">target_row</obj_property>
+      <obj_property name="ObjectShortName">target_row</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/target_col" type="other">
+      <obj_property name="ElementShortName">target_col</obj_property>
+      <obj_property name="ObjectShortName">target_col</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/curr_row_out" type="other">
+      <obj_property name="ElementShortName">curr_row_out</obj_property>
+      <obj_property name="ObjectShortName">curr_row_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/frame_row_modulo_end" type="other">
+      <obj_property name="ElementShortName">frame_row_modulo_end</obj_property>
+      <obj_property name="ObjectShortName">frame_row_modulo_end</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/frame_col_modulo_end" type="other">
+      <obj_property name="ElementShortName">frame_col_modulo_end</obj_property>
+      <obj_property name="ObjectShortName">frame_col_modulo_end</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/frame_rows_en" type="array">
+      <obj_property name="ElementShortName">frame_rows_en[0:5]</obj_property>
+      <obj_property name="ObjectShortName">frame_rows_en[0:5]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/frame_cols_en" type="array">
+      <obj_property name="ElementShortName">frame_cols_en[0:5]</obj_property>
+      <obj_property name="ObjectShortName">frame_cols_en[0:5]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/lanczos_col_neighbors_state" type="other">
+      <obj_property name="ElementShortName">lanczos_col_neighbors_state</obj_property>
+      <obj_property name="ObjectShortName">lanczos_col_neighbors_state</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/lanczos_row_neighbors_state" type="other">
+      <obj_property name="ElementShortName">lanczos_row_neighbors_state</obj_property>
+      <obj_property name="ObjectShortName">lanczos_row_neighbors_state</obj_property>
+   </wvobject>
+   <wvobject fp_name="group1693" type="group">
+      <obj_property name="label">start signals</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/pixel_out_read_start" type="logic">
+         <obj_property name="ElementShortName">pixel_out_read_start</obj_property>
+         <obj_property name="ObjectShortName">pixel_out_read_start</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/lanczos_start" type="logic">
+         <obj_property name="ElementShortName">lanczos_start</obj_property>
+         <obj_property name="ObjectShortName">lanczos_start</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/pixel_out_start" type="logic">
+         <obj_property name="ElementShortName">pixel_out_start</obj_property>
+         <obj_property name="ObjectShortName">pixel_out_start</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/incoming_pixel_sig" type="array">
+      <obj_property name="ElementShortName">incoming_pixel_sig[0:2][7:0]</obj_property>
+      <obj_property name="ObjectShortName">incoming_pixel_sig[0:2][7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/outgoing_pixel_sig" type="array">
+      <obj_property name="ElementShortName">outgoing_pixel_sig[0:2][7:0]</obj_property>
+      <obj_property name="ObjectShortName">outgoing_pixel_sig[0:2][7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="group297" type="group">
+      <obj_property name="label">delay</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/DELAY_SIG_count" type="other">
+         <obj_property name="ElementShortName">DELAY_SIG_count</obj_property>
+         <obj_property name="ObjectShortName">DELAY_SIG_count</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/DELAY_SIG_pixel_read_pipeline_count" type="other">
+         <obj_property name="ElementShortName">DELAY_SIG_pixel_read_pipeline_count</obj_property>
+         <obj_property name="ObjectShortName">DELAY_SIG_pixel_read_pipeline_count</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/DELAY_SIG_lanczos_pipeline_count" type="other">
+         <obj_property name="ElementShortName">DELAY_SIG_lanczos_pipeline_count</obj_property>
+         <obj_property name="ObjectShortName">DELAY_SIG_lanczos_pipeline_count</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group1692" type="group">
+      <obj_property name="label">pixel_out</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/PIXEL_OUT_SIG_next_pixel_col_out" type="other">
+         <obj_property name="ElementShortName">PIXEL_OUT_SIG_next_pixel_col_out</obj_property>
+         <obj_property name="ObjectShortName">PIXEL_OUT_SIG_next_pixel_col_out</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/PIXEL_OUT_SIG_next_pixel_row_out" type="other">
+         <obj_property name="ElementShortName">PIXEL_OUT_SIG_next_pixel_row_out</obj_property>
+         <obj_property name="ObjectShortName">PIXEL_OUT_SIG_next_pixel_row_out</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/PIXEL_OUT_SIG_is_col_blanking" type="logic">
+         <obj_property name="ElementShortName">PIXEL_OUT_SIG_is_col_blanking</obj_property>
+         <obj_property name="ObjectShortName">PIXEL_OUT_SIG_is_col_blanking</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/PIXEL_OUT_SIG_is_row_blanking" type="logic">
+         <obj_property name="ElementShortName">PIXEL_OUT_SIG_is_row_blanking</obj_property>
+         <obj_property name="ObjectShortName">PIXEL_OUT_SIG_is_row_blanking</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/PIXEL_OUT_SIG_col_blanking_count" type="other">
+         <obj_property name="ElementShortName">PIXEL_OUT_SIG_col_blanking_count</obj_property>
+         <obj_property name="ObjectShortName">PIXEL_OUT_SIG_col_blanking_count</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/PIXEL_OUT_SIG_row_blanking_count" type="other">
+         <obj_property name="ElementShortName">PIXEL_OUT_SIG_row_blanking_count</obj_property>
+         <obj_property name="ObjectShortName">PIXEL_OUT_SIG_row_blanking_count</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/PIXEL_OUT_SIG_row_blanking_horizontal_pixel" type="other">
+         <obj_property name="ElementShortName">PIXEL_OUT_SIG_row_blanking_horizontal_pixel</obj_property>
+         <obj_property name="ObjectShortName">PIXEL_OUT_SIG_row_blanking_horizontal_pixel</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group1691" type="group">
+      <obj_property name="label">lanczos</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/LANCZOS_SIG_next_pixel_col_out" type="other">
+         <obj_property name="ElementShortName">LANCZOS_SIG_next_pixel_col_out</obj_property>
+         <obj_property name="ObjectShortName">LANCZOS_SIG_next_pixel_col_out</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/LANCZOS_SIG_next_pixel_row_out" type="other">
+         <obj_property name="ElementShortName">LANCZOS_SIG_next_pixel_row_out</obj_property>
+         <obj_property name="ObjectShortName">LANCZOS_SIG_next_pixel_row_out</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/LANCZOS_SIG_frame_col_modulo_end_var" type="other">
+         <obj_property name="ElementShortName">LANCZOS_SIG_frame_col_modulo_end_var</obj_property>
+         <obj_property name="ObjectShortName">LANCZOS_SIG_frame_col_modulo_end_var</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/LANCZOS_SIG_frame_row_modulo_end_var" type="other">
+         <obj_property name="ElementShortName">LANCZOS_SIG_frame_row_modulo_end_var</obj_property>
+         <obj_property name="ObjectShortName">LANCZOS_SIG_frame_row_modulo_end_var</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/LANCZOS_SIG_is_col_blanking" type="logic">
+         <obj_property name="ElementShortName">LANCZOS_SIG_is_col_blanking</obj_property>
+         <obj_property name="ObjectShortName">LANCZOS_SIG_is_col_blanking</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/LANCZOS_SIG_is_row_blanking" type="logic">
+         <obj_property name="ElementShortName">LANCZOS_SIG_is_row_blanking</obj_property>
+         <obj_property name="ObjectShortName">LANCZOS_SIG_is_row_blanking</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/LANCZOS_SIG_col_blanking_count" type="other">
+         <obj_property name="ElementShortName">LANCZOS_SIG_col_blanking_count</obj_property>
+         <obj_property name="ObjectShortName">LANCZOS_SIG_col_blanking_count</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/LANCZOS_SIG_row_blanking_count" type="other">
+         <obj_property name="ElementShortName">LANCZOS_SIG_row_blanking_count</obj_property>
+         <obj_property name="ObjectShortName">LANCZOS_SIG_row_blanking_count</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/LANCZOS_SIG_target_col_var" type="other">
+         <obj_property name="ElementShortName">LANCZOS_SIG_target_col_var</obj_property>
+         <obj_property name="ObjectShortName">LANCZOS_SIG_target_col_var</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/LANCZOS_SIG_target_row_var" type="other">
+         <obj_property name="ElementShortName">LANCZOS_SIG_target_row_var</obj_property>
+         <obj_property name="ObjectShortName">LANCZOS_SIG_target_row_var</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/LANCZOS_SIG_lanczos_col_neighbors_state_var" type="other">
+         <obj_property name="ElementShortName">LANCZOS_SIG_lanczos_col_neighbors_state_var</obj_property>
+         <obj_property name="ObjectShortName">LANCZOS_SIG_lanczos_col_neighbors_state_var</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/LANCZOS_SIG_lanczos_row_neighbors_state_var" type="other">
+         <obj_property name="ElementShortName">LANCZOS_SIG_lanczos_row_neighbors_state_var</obj_property>
+         <obj_property name="ObjectShortName">LANCZOS_SIG_lanczos_row_neighbors_state_var</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group1690" type="group">
+      <obj_property name="label">ram_interfacer</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/BUFFER_READER_SIG_target_col_var" type="other">
+         <obj_property name="ElementShortName">BUFFER_READER_SIG_target_col_var</obj_property>
+         <obj_property name="ObjectShortName">BUFFER_READER_SIG_target_col_var</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/BUFFER_READER_SIG_target_row_var" type="other">
+         <obj_property name="ElementShortName">BUFFER_READER_SIG_target_row_var</obj_property>
+         <obj_property name="ObjectShortName">BUFFER_READER_SIG_target_row_var</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/BUFFER_READER_SIG_lanczos_col_neighbors_state" type="other">
+         <obj_property name="ElementShortName">BUFFER_READER_SIG_lanczos_col_neighbors_state</obj_property>
+         <obj_property name="ObjectShortName">BUFFER_READER_SIG_lanczos_col_neighbors_state</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/BUFFER_READER_SIG_lanczos_row_neighbors_state" type="other">
+         <obj_property name="ElementShortName">BUFFER_READER_SIG_lanczos_row_neighbors_state</obj_property>
+         <obj_property name="ObjectShortName">BUFFER_READER_SIG_lanczos_row_neighbors_state</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/BUFFER_READER_SIG_next_pixel_col_out" type="other">
+         <obj_property name="ElementShortName">BUFFER_READER_SIG_next_pixel_col_out</obj_property>
+         <obj_property name="ObjectShortName">BUFFER_READER_SIG_next_pixel_col_out</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/BUFFER_READER_SIG_next_pixel_row_out" type="other">
+         <obj_property name="ElementShortName">BUFFER_READER_SIG_next_pixel_row_out</obj_property>
+         <obj_property name="ObjectShortName">BUFFER_READER_SIG_next_pixel_row_out</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/BUFFER_READER_SIG_is_col_blanking" type="logic">
+         <obj_property name="ElementShortName">BUFFER_READER_SIG_is_col_blanking</obj_property>
+         <obj_property name="ObjectShortName">BUFFER_READER_SIG_is_col_blanking</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/BUFFER_READER_SIG_is_row_blanking" type="logic">
+         <obj_property name="ElementShortName">BUFFER_READER_SIG_is_row_blanking</obj_property>
+         <obj_property name="ObjectShortName">BUFFER_READER_SIG_is_row_blanking</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/BUFFER_READER_SIG_col_blanking_count" type="other">
+         <obj_property name="ElementShortName">BUFFER_READER_SIG_col_blanking_count</obj_property>
+         <obj_property name="ObjectShortName">BUFFER_READER_SIG_col_blanking_count</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/BUFFER_READER_SIG_row_blanking_count" type="other">
+         <obj_property name="ElementShortName">BUFFER_READER_SIG_row_blanking_count</obj_property>
+         <obj_property name="ObjectShortName">BUFFER_READER_SIG_row_blanking_count</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group1663" type="group">
+      <obj_property name="label">pixel_insert</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/PIXEL_INSERT_SIG_col_in_is_max" type="logic">
+         <obj_property name="ElementShortName">PIXEL_INSERT_SIG_col_in_is_max</obj_property>
+         <obj_property name="ObjectShortName">PIXEL_INSERT_SIG_col_in_is_max</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/PIXEL_INSERT_SIG_row_in_is_max" type="logic">
+         <obj_property name="ElementShortName">PIXEL_INSERT_SIG_row_in_is_max</obj_property>
+         <obj_property name="ObjectShortName">PIXEL_INSERT_SIG_row_in_is_max</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/PIXEL_INSERT_SIG_din_offset" type="other">
+         <obj_property name="ElementShortName">PIXEL_INSERT_SIG_din_offset</obj_property>
+         <obj_property name="ObjectShortName">PIXEL_INSERT_SIG_din_offset</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/PIXEL_INSERT_SIG_new_pixel" type="array">
+         <obj_property name="ElementShortName">PIXEL_INSERT_SIG_new_pixel[23:0]</obj_property>
+         <obj_property name="ObjectShortName">PIXEL_INSERT_SIG_new_pixel[23:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/PIXEL_INSERT_SIG_is_max" type="array">
+         <obj_property name="ElementShortName">PIXEL_INSERT_SIG_is_max[1:0]</obj_property>
+         <obj_property name="ObjectShortName">PIXEL_INSERT_SIG_is_max[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/PIXEL_INSERT_SIG_next_col_in" type="other">
+         <obj_property name="ElementShortName">PIXEL_INSERT_SIG_next_col_in</obj_property>
+         <obj_property name="ObjectShortName">PIXEL_INSERT_SIG_next_col_in</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/PIXEL_INSERT_SIG_bram_wr_en_var" type="array">
+         <obj_property name="ElementShortName">PIXEL_INSERT_SIG_bram_wr_en_var[20:0]</obj_property>
+         <obj_property name="ObjectShortName">PIXEL_INSERT_SIG_bram_wr_en_var[20:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group924" type="group">
+      <obj_property name="label">Constants</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/LANCZOS_RADIUS" type="other">
+         <obj_property name="ElementShortName">LANCZOS_RADIUS</obj_property>
+         <obj_property name="ObjectShortName">LANCZOS_RADIUS</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/LANCZOS_DIAMETER" type="other">
+         <obj_property name="ElementShortName">LANCZOS_DIAMETER</obj_property>
+         <obj_property name="ObjectShortName">LANCZOS_DIAMETER</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/PIXELS_ROW_IN" type="other">
+         <obj_property name="ElementShortName">PIXELS_ROW_IN</obj_property>
+         <obj_property name="ObjectShortName">PIXELS_ROW_IN</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/PIXELS_COL_IN" type="other">
+         <obj_property name="ElementShortName">PIXELS_COL_IN</obj_property>
+         <obj_property name="ObjectShortName">PIXELS_COL_IN</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/PIXELS_ROW_OUT" type="other">
+         <obj_property name="ElementShortName">PIXELS_ROW_OUT</obj_property>
+         <obj_property name="ObjectShortName">PIXELS_ROW_OUT</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/PIXELS_COL_OUT" type="other">
+         <obj_property name="ElementShortName">PIXELS_COL_OUT</obj_property>
+         <obj_property name="ObjectShortName">PIXELS_COL_OUT</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/RED" type="other">
+         <obj_property name="ElementShortName">RED</obj_property>
+         <obj_property name="ObjectShortName">RED</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/GREEN" type="other">
+         <obj_property name="ElementShortName">GREEN</obj_property>
+         <obj_property name="ObjectShortName">GREEN</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/BLUE" type="other">
+         <obj_property name="ElementShortName">BLUE</obj_property>
+         <obj_property name="ObjectShortName">BLUE</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/RGB_BITS" type="other">
+         <obj_property name="ElementShortName">RGB_BITS</obj_property>
+         <obj_property name="ObjectShortName">RGB_BITS</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/COLORS_PACKED_BIT_TOTAL" type="other">
+         <obj_property name="ElementShortName">COLORS_PACKED_BIT_TOTAL</obj_property>
+         <obj_property name="ObjectShortName">COLORS_PACKED_BIT_TOTAL</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/BRAM_MAX_ADDR" type="other">
+         <obj_property name="ElementShortName">BRAM_MAX_ADDR</obj_property>
+         <obj_property name="ObjectShortName">BRAM_MAX_ADDR</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/bram_wr_en_port2_ZERO" type="array">
+         <obj_property name="ElementShortName">bram_wr_en_port2_ZERO[20:0]</obj_property>
+         <obj_property name="ObjectShortName">bram_wr_en_port2_ZERO[20:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/bram_din_port2_ZERO" type="array">
+         <obj_property name="ElementShortName">bram_din_port2_ZERO[167:0]</obj_property>
+         <obj_property name="ObjectShortName">bram_din_port2_ZERO[167:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/ROW_IN_WINDOW_MIN" type="other">
+         <obj_property name="ElementShortName">ROW_IN_WINDOW_MIN</obj_property>
+         <obj_property name="ObjectShortName">ROW_IN_WINDOW_MIN</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/COL_IN_WINDOW_MIN" type="other">
+         <obj_property name="ElementShortName">COL_IN_WINDOW_MIN</obj_property>
+         <obj_property name="ObjectShortName">COL_IN_WINDOW_MIN</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/FIVE" type="other">
+         <obj_property name="ElementShortName">FIVE</obj_property>
+         <obj_property name="ObjectShortName">FIVE</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/THREE" type="other">
+         <obj_property name="ElementShortName">THREE</obj_property>
+         <obj_property name="ObjectShortName">THREE</obj_property>
+      </wvobject>
+      <wvobject fp_name="/frame_buffer_tb/frame_row_buffer_inst/ONE" type="other">
+         <obj_property name="ElementShortName">ONE</obj_property>
+         <obj_property name="ObjectShortName">ONE</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>

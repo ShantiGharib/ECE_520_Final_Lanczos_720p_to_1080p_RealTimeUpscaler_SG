@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2023.2.2 (64-bit)
+# SW Build 4126759 on Thu Feb  8 23:53:51 MST 2024
+# IP Build 4126054 on Fri Feb  9 11:39:09 MST 2024
+# SharedData Build 4115275 on Tue Jan 30 00:40:57 MST 2024
+# Start of session at: Thu Dec  3 16:41:05 2026
+# Process ID: 92020
+# Current directory: E:/Vivado/Projects/ECE_520_Final/Block_Design_720p_Copy/project_3/project_3.runs/dvi2rgb_0_synth_1
+# Command line: vivado.exe -log dvi2rgb_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source dvi2rgb_0.tcl
+# Log file: E:/Vivado/Projects/ECE_520_Final/Block_Design_720p_Copy/project_3/project_3.runs/dvi2rgb_0_synth_1/dvi2rgb_0.vds
+# Journal file: E:/Vivado/Projects/ECE_520_Final/Block_Design_720p_Copy/project_3/project_3.runs/dvi2rgb_0_synth_1\vivado.jou
+# Running On: Shanti_Desktop, OS: Windows, CPU Frequency: 3696 MHz, CPU Physical cores: 10, Host memory: 102943 MB
+#-----------------------------------------------------------
+source dvi2rgb_0.tcl -notrace

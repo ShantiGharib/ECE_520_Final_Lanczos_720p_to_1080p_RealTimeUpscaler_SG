@@ -1,0 +1,15 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../Block_Design.gen/sources_1/bd/design_1/ipshared/c2c6" \
+"../../../../Block_Design.ip_user_files/bd/design_1/ip/design_1_dvi2rgb_0_1/src/ila_pixclk/sim/ila_pixclk.v" \
+"../../../../Block_Design.ip_user_files/bd/design_1/ip/design_1_dvi2rgb_0_1/src/ila_refclk/sim/ila_refclk.v" \
+"../../../../Block_Design.ip_user_files/bd/design_1/ip/design_1_clk_wiz_2/design_1_clk_wiz_2_clk_wiz.v" \
+"../../../../Block_Design.ip_user_files/bd/design_1/ip/design_1_clk_wiz_2/design_1_clk_wiz_2.v" \
+"../../../../Block_Design.ip_user_files/bd/design_1/sim/design_1.v" \
+"../../../../Block_Design.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v" \
+"../../../../Block_Design.srcs/sim_1/new/tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

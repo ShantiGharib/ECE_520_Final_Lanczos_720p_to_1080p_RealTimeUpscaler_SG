@@ -1,0 +1,12 @@
+xpm_cdc.sv,systemverilog,xpm,../../../../../../../../Xilinx/Vivado/2023.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv,
+xpm_memory.sv,systemverilog,xpm,../../../../../../../../Xilinx/Vivado/2023.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv,
+xpm_VCOMP.vhd,vhdl,xpm,../../../../../../../../Xilinx/Vivado/2023.2/data/ip/xpm/xpm_VCOMP.vhd,
+blk_mem_gen_v8_4.v,verilog,blk_mem_gen_v8_4_7,../../../ipstatic/simulation/blk_mem_gen_v8_4.v,
+blk_mem_gen_0.v,verilog,xil_defaultlib,../../../ip/LANCZOS5_0/src/blk_mem_gen_0/sim/blk_mem_gen_0.v,
+pixel_data_type copy.vhd,vhdl 2008,xil_defaultlib,../../../ip/LANCZOS5_0/src/pixel_data_type copy.vhd,
+buffer_ram_interfacer.vhd,vhdl 2008,xil_defaultlib,../../../ip/LANCZOS5_0/src/buffer_ram_interfacer.vhd,
+lanczos_sum.vhd,vhdl 2008,xil_defaultlib,../../../ip/LANCZOS5_0/src/lanczos_sum.vhd,
+frame_row_buffer_1280_720_1920_1080 copy.vhd,vhdl 2008,xil_defaultlib,../../../ip/LANCZOS5_0/src/frame_row_buffer_1280_720_1920_1080 copy.vhd,
+LANCZOS.vhd,vhdl 2008,xil_defaultlib,../../../ip/LANCZOS5_0/src/LANCZOS.vhd,
+LANCZOS5_0.vhd,vhdl,xil_defaultlib,../../../ip/LANCZOS5_0/sim/LANCZOS5_0.vhd,
+glbl.v,Verilog,xil_defaultlib,glbl.v

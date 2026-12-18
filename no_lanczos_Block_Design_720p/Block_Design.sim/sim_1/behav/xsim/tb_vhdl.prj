@@ -1,0 +1,25 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../Block_Design.gen/sources_1/bd/design_1/ipshared/f99d/src/DVI_Constants.vhd" \
+"../../../../Block_Design.gen/sources_1/bd/design_1/ipshared/f99d/src/ChannelBond.vhd" \
+"../../../../Block_Design.gen/sources_1/bd/design_1/ipshared/f99d/src/SyncAsync.vhd" \
+"../../../../Block_Design.gen/sources_1/bd/design_1/ipshared/f99d/src/GlitchFilter.vhd" \
+"../../../../Block_Design.gen/sources_1/bd/design_1/ipshared/f99d/src/TWI_SlaveCtl.vhd" \
+"../../../../Block_Design.gen/sources_1/bd/design_1/ipshared/f99d/src/EEPROM_8b.vhd" \
+"../../../../Block_Design.gen/sources_1/bd/design_1/ipshared/f99d/src/InputSERDES.vhd" \
+"../../../../Block_Design.gen/sources_1/bd/design_1/ipshared/f99d/src/PhaseAlign.vhd" \
+"../../../../Block_Design.gen/sources_1/bd/design_1/ipshared/f99d/src/ResyncToBUFG.vhd" \
+"../../../../Block_Design.gen/sources_1/bd/design_1/ipshared/f99d/src/SyncAsyncReset.vhd" \
+"../../../../Block_Design.gen/sources_1/bd/design_1/ipshared/f99d/src/SyncBase.vhd" \
+"../../../../Block_Design.gen/sources_1/bd/design_1/ipshared/f99d/src/TMDS_Clocking.vhd" \
+"../../../../Block_Design.gen/sources_1/bd/design_1/ipshared/f99d/src/TMDS_Decoder.vhd" \
+"../../../../Block_Design.gen/sources_1/bd/design_1/ipshared/f99d/src/dvi2rgb.vhd" \
+"../../../../Block_Design.ip_user_files/bd/design_1/ip/design_1_dvi2rgb_0_1/sim/design_1_dvi2rgb_0_1.vhd" \
+"../../../../Block_Design.gen/sources_1/bd/design_1/ipshared/d57c/src/ClockGen.vhd" \
+"../../../../Block_Design.gen/sources_1/bd/design_1/ipshared/d57c/src/OutputSERDES.vhd" \
+"../../../../Block_Design.gen/sources_1/bd/design_1/ipshared/d57c/src/TMDS_Encoder.vhd" \
+"../../../../Block_Design.gen/sources_1/bd/design_1/ipshared/d57c/src/rgb2dvi.vhd" \
+"../../../../Block_Design.ip_user_files/bd/design_1/ip/design_1_rgb2dvi_0_1/sim/design_1_rgb2dvi_0_1.vhd" \
+
+# Do not sort compile order
+nosort

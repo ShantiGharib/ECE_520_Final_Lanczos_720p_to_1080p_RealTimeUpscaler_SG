@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="dvi_constants" />
+            <top_module name="glbl" />
+            <top_module name="tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000 us"></ZoomStartTime>
+      <ZoomEndTime time="20.000001 us"></ZoomEndTime>
+      <Cursor1Time time="0.680814 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="340"></NameColumnWidth>
+      <ValueColumnWidth column_width="130"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="46" />
+   <wvobject fp_name="/tb/hdmi_in_clk_p" type="logic">
+      <obj_property name="ElementShortName">hdmi_in_clk_p</obj_property>
+      <obj_property name="ObjectShortName">hdmi_in_clk_p</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/hdmi_in_clk_n" type="logic">
+      <obj_property name="ElementShortName">hdmi_in_clk_n</obj_property>
+      <obj_property name="ObjectShortName">hdmi_in_clk_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/hdmi_in_data_p" type="array">
+      <obj_property name="ElementShortName">hdmi_in_data_p[0:2]</obj_property>
+      <obj_property name="ObjectShortName">hdmi_in_data_p[0:2]</obj_property>
+      <obj_property name="Reversed">true</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/hdmi_in_data_n" type="array">
+      <obj_property name="ElementShortName">hdmi_in_data_n[0:2]</obj_property>
+      <obj_property name="ObjectShortName">hdmi_in_data_n[0:2]</obj_property>
+      <obj_property name="Reversed">true</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/pRst_n" type="logic">
+      <obj_property name="ElementShortName">pRst_n</obj_property>
+      <obj_property name="ObjectShortName">pRst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/powered_off" type="logic">
+      <obj_property name="ElementShortName">powered_off</obj_property>
+      <obj_property name="ObjectShortName">powered_off</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/reset_rtl" type="logic">
+      <obj_property name="ElementShortName">reset_rtl</obj_property>
+      <obj_property name="ObjectShortName">reset_rtl</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/sys_clock" type="logic">
+      <obj_property name="ElementShortName">sys_clock</obj_property>
+      <obj_property name="ObjectShortName">sys_clock</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/hdmi_out_clk_p" type="logic">
+      <obj_property name="ElementShortName">hdmi_out_clk_p</obj_property>
+      <obj_property name="ObjectShortName">hdmi_out_clk_p</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/hdmi_out_clk_n" type="logic">
+      <obj_property name="ElementShortName">hdmi_out_clk_n</obj_property>
+      <obj_property name="ObjectShortName">hdmi_out_clk_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/hdmi_out_data_p" type="array">
+      <obj_property name="ElementShortName">hdmi_out_data_p[0:2]</obj_property>
+      <obj_property name="ObjectShortName">hdmi_out_data_p[0:2]</obj_property>
+      <obj_property name="Reversed">true</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/hdmi_out_data_n" type="array">
+      <obj_property name="ElementShortName">hdmi_out_data_n[0:2]</obj_property>
+      <obj_property name="ObjectShortName">hdmi_out_data_n[0:2]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+      <obj_property name="Reversed">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/curr_frame" type="array">
+      <obj_property name="ElementShortName">curr_frame[31:0]</obj_property>
+      <obj_property name="ObjectShortName">curr_frame[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/red_disparity" type="array">
+      <obj_property name="ElementShortName">red_disparity[31:0]</obj_property>
+      <obj_property name="ObjectShortName">red_disparity[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/green_disparity" type="array">
+      <obj_property name="ElementShortName">green_disparity[31:0]</obj_property>
+      <obj_property name="ObjectShortName">green_disparity[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/blue_disparity" type="array">
+      <obj_property name="ElementShortName">blue_disparity[31:0]</obj_property>
+      <obj_property name="ObjectShortName">blue_disparity[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/in_function_bit" type="logic">
+      <obj_property name="ElementShortName">in_function_bit</obj_property>
+      <obj_property name="ObjectShortName">in_function_bit</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/clk_wiz/clk_out1" type="logic">
+      <obj_property name="ElementShortName">clk_out1</obj_property>
+      <obj_property name="ObjectShortName">clk_out1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/clk_wiz/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/clk_wiz/power_down" type="logic">
+      <obj_property name="ElementShortName">power_down</obj_property>
+      <obj_property name="ObjectShortName">power_down</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/clk_wiz/locked" type="logic">
+      <obj_property name="ElementShortName">locked</obj_property>
+      <obj_property name="ObjectShortName">locked</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/clk_wiz/clk_in1" type="logic">
+      <obj_property name="ElementShortName">clk_in1</obj_property>
+      <obj_property name="ObjectShortName">clk_in1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/dvi2rgb_0/TMDS_Clk_p" type="logic">
+      <obj_property name="ElementShortName">TMDS_Clk_p</obj_property>
+      <obj_property name="ObjectShortName">TMDS_Clk_p</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/dvi2rgb_0/TMDS_Clk_n" type="logic">
+      <obj_property name="ElementShortName">TMDS_Clk_n</obj_property>
+      <obj_property name="ObjectShortName">TMDS_Clk_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/dvi2rgb_0/TMDS_Data_p" type="array">
+      <obj_property name="ElementShortName">TMDS_Data_p[2:0]</obj_property>
+      <obj_property name="ObjectShortName">TMDS_Data_p[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/dvi2rgb_0/TMDS_Data_n" type="array">
+      <obj_property name="ElementShortName">TMDS_Data_n[2:0]</obj_property>
+      <obj_property name="ObjectShortName">TMDS_Data_n[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/dvi2rgb_0/RefClk" type="logic">
+      <obj_property name="ElementShortName">RefClk</obj_property>
+      <obj_property name="ObjectShortName">RefClk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/dvi2rgb_0/aRst_n" type="logic">
+      <obj_property name="ElementShortName">aRst_n</obj_property>
+      <obj_property name="ObjectShortName">aRst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/dvi2rgb_0/vid_pData" type="array">
+      <obj_property name="ElementShortName">vid_pData[23:0]</obj_property>
+      <obj_property name="ObjectShortName">vid_pData[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/dvi2rgb_0/vid_pVDE" type="logic">
+      <obj_property name="ElementShortName">vid_pVDE</obj_property>
+      <obj_property name="ObjectShortName">vid_pVDE</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/dvi2rgb_0/vid_pHSync" type="logic">
+      <obj_property name="ElementShortName">vid_pHSync</obj_property>
+      <obj_property name="ObjectShortName">vid_pHSync</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/dvi2rgb_0/vid_pVSync" type="logic">
+      <obj_property name="ElementShortName">vid_pVSync</obj_property>
+      <obj_property name="ObjectShortName">vid_pVSync</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/dvi2rgb_0/PixelClk" type="logic">
+      <obj_property name="ElementShortName">PixelClk</obj_property>
+      <obj_property name="ObjectShortName">PixelClk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/dvi2rgb_0/aPixelClkLckd" type="logic">
+      <obj_property name="ElementShortName">aPixelClkLckd</obj_property>
+      <obj_property name="ObjectShortName">aPixelClkLckd</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/dvi2rgb_0/pLocked" type="logic">
+      <obj_property name="ElementShortName">pLocked</obj_property>
+      <obj_property name="ObjectShortName">pLocked</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/dvi2rgb_0/pRst_n" type="logic">
+      <obj_property name="ElementShortName">pRst_n</obj_property>
+      <obj_property name="ObjectShortName">pRst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/rgb2dvi_0/TMDS_Clk_p" type="logic">
+      <obj_property name="ElementShortName">TMDS_Clk_p</obj_property>
+      <obj_property name="ObjectShortName">TMDS_Clk_p</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/rgb2dvi_0/TMDS_Clk_n" type="logic">
+      <obj_property name="ElementShortName">TMDS_Clk_n</obj_property>
+      <obj_property name="ObjectShortName">TMDS_Clk_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/rgb2dvi_0/TMDS_Data_p" type="array">
+      <obj_property name="ElementShortName">TMDS_Data_p[2:0]</obj_property>
+      <obj_property name="ObjectShortName">TMDS_Data_p[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/rgb2dvi_0/TMDS_Data_n" type="array">
+      <obj_property name="ElementShortName">TMDS_Data_n[2:0]</obj_property>
+      <obj_property name="ObjectShortName">TMDS_Data_n[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/rgb2dvi_0/aRst_n" type="logic">
+      <obj_property name="ElementShortName">aRst_n</obj_property>
+      <obj_property name="ObjectShortName">aRst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/rgb2dvi_0/vid_pData" type="array">
+      <obj_property name="ElementShortName">vid_pData[23:0]</obj_property>
+      <obj_property name="ObjectShortName">vid_pData[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/rgb2dvi_0/vid_pVDE" type="logic">
+      <obj_property name="ElementShortName">vid_pVDE</obj_property>
+      <obj_property name="ObjectShortName">vid_pVDE</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/rgb2dvi_0/vid_pHSync" type="logic">
+      <obj_property name="ElementShortName">vid_pHSync</obj_property>
+      <obj_property name="ObjectShortName">vid_pHSync</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/rgb2dvi_0/vid_pVSync" type="logic">
+      <obj_property name="ElementShortName">vid_pVSync</obj_property>
+      <obj_property name="ObjectShortName">vid_pVSync</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/design_inst_tb/design_1_i/rgb2dvi_0/PixelClk" type="logic">
+      <obj_property name="ElementShortName">PixelClk</obj_property>
+      <obj_property name="ObjectShortName">PixelClk</obj_property>
+   </wvobject>
+</wave_config>
