@@ -36,29 +36,38 @@ entity frame_buffer_tb is
 end frame_buffer_tb;
 
 architecture Behavioral of frame_buffer_tb is
+    constant sync_polarity : std_logic := '1';
 	constant CLK_1080_PERIOD : time := 6.734 ns;
 	signal clk_1080 : std_logic := '0';
 	constant CLK_720_PERIOD : time := CLK_1080_PERIOD * 2;
 	signal clk_720 : std_logic := '0';
-	signal rst : std_logic := '0';
+	signal rst_read, rst_write : std_logic := '0';
 	signal incoming_pixel : std_logic_vector(23 downto 0);
-	signal vid_pVDE_in    : std_logic := '1';
+	signal vid_pVDE_in_read, vid_pVDE_in_write : std_logic := '0';
+    signal vid_pVSync_in_read, vid_pVSync_in_write : std_logic := not sync_polarity;
 	signal vid_pVDE_out, vid_pHSync_out, vid_pVSync_out : std_logic;
 	signal outgoing_pixel : std_logic_vector(23 downto 0);
 begin
 
-	frame_row_buffer_inst: entity work.frame_row_buffer
-	port map (
-	  clk_read       => clk_1080,
-	  clk_write      => clk_720,
-	  rst            => rst,
-	  incoming_pixel => incoming_pixel,
-	  vid_pVDE_in    => vid_pVDE_in,
-	  vid_pVDE_out   => vid_pVDE_out,
-	  vid_pHSync_out => vid_pHSync_out,
-	  vid_pVSync_out => vid_pVSync_out,
-	  outgoing_pixel => outgoing_pixel
-	);
+    frame_row_buffer_inst: entity work.frame_row_buffer
+    generic map(
+        sync_polarity => sync_polarity
+    )
+    port map (
+      clk_read            => clk_1080,
+      clk_write           => clk_720,
+      rst_read            => rst_read,
+      rst_write           => rst_write,
+      incoming_pixel      => incoming_pixel,
+      vid_pVDE_in_read    => vid_pVDE_in_read,
+      vid_pVDE_in_write   => vid_pVDE_in_write,
+      vid_pVSync_in_read  => vid_pVSync_in_read,
+      vid_pVSync_in_write => vid_pVSync_in_write,
+      vid_pVDE_out        => vid_pVDE_out,
+      vid_pHSync_out      => vid_pHSync_out,
+      vid_pVSync_out      => vid_pVSync_out,
+      outgoing_pixel      => outgoing_pixel
+    );
 
 	CLK_PROCESS : process
   	begin
@@ -72,31 +81,29 @@ begin
   	end process;
 
 	test_process : process
-		constant curr_row : integer := 0;
-		constant curr_col : integer := 0;
 		constant MAX_ROW : integer := 720-1;
 		constant MAX_COL : integer := 1280-1;
 		constant COL_BLANKING_COUNT : integer := 270-1;
-		constant ROW_BLANKING_COUNT : integer := 30 * (COL_BLANKING_COUNT + 1) + COL_BLANKING_COUNT; 
+		constant ROW_BLANKING_COUNT : integer := 30 * (COL_BLANKING_COUNT + 1) + COL_BLANKING_COUNT;
+        constant PIXEL_OUT_ROW_FRONT_PORCH   : integer := 4 * (COL_BLANKING_COUNT + 1);
+	    constant PIXEL_OUT_ROW_SYNC_INTERVAL : integer := 5 * (COL_BLANKING_COUNT + 1);
 	begin
         for k in 0 to 1 loop
-            for i in 0 to (MAX_COL - curr_col)/2 loop
-                incoming_pixel <= 24x"FFAE59";
-                wait until rising_edge(clk_720);
-                wait for 100 ps;
-                incoming_pixel <= 24x"AE19CD";
-                wait until rising_edge(clk_720);
-                wait for 100 ps;
-            end loop;
-            
-            vid_pVDE_in <= '0';
-            for i in 0 to COL_BLANKING_COUNT loop
+            for i in 0 to ROW_BLANKING_COUNT loop
+                if (i = PIXEL_OUT_ROW_FRONT_PORCH) then
+                    vid_pVSync_in_read  <= sync_polarity;
+                    vid_pVSync_in_write <= sync_polarity;
+                elsif (i = (PIXEL_OUT_ROW_FRONT_PORCH + PIXEL_OUT_ROW_SYNC_INTERVAL)) then
+                    vid_pVSync_in_read  <= not sync_polarity;
+                    vid_pVSync_in_write <= not sync_polarity;
+                end if;
                 wait until rising_edge(clk_720);
                 wait for 100 ps;
             end loop;
             
-            for j in curr_row + 1 to MAX_ROW loop
-                vid_pVDE_in <= '1';
+            for j in 0 to MAX_ROW loop
+                vid_pVDE_in_read <= '1';
+                vid_pVDE_in_write <= '1';
                 for i in 0 to MAX_COL / 2 loop
                     incoming_pixel <= 24x"FFAE59";
                     wait until rising_edge(clk_720);
@@ -106,24 +113,17 @@ begin
                     wait for 100 ps;
                 end loop;
                 
-                vid_pVDE_in <= '0';
+                vid_pVDE_in_read  <= '0';
+                vid_pVDE_in_write <= '0';
                 for i in 0 to COL_BLANKING_COUNT loop
                     wait until rising_edge(clk_720);
                     wait for 100 ps;
                 end loop;
             end loop;
-            
-            for j in 0 to ROW_BLANKING_COUNT loop
-                wait until rising_edge(clk_720);
-                wait for 100 ps;
-            end loop;
-            
-            vid_pVDE_in <= '1';
-            wait until rising_edge(clk_720);
-            wait for 100 ps;
+
         end loop;
         
-        wait for 64 us;
+        wait for 63724 ns;
         finish;
 	end process;
 
