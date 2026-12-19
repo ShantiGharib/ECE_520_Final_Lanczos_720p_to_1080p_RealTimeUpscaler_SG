@@ -1,4 +1,4 @@
-# ECE_520_Lab2_AXI_GPIO_SG
+# ECE_520_Final_Lanczos_720p_to_1080p_RealTimeUpscaler_SG
 
 # Overview
     This project was about building a real-time 720p to 1080p 16x9 aspect ratio video upscaler for use with the Zybo Z7-20 board in VHDL 2008. 
