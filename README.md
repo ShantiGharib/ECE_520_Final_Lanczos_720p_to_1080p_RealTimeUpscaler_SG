@@ -9,7 +9,6 @@
       part 1: no filters -- 720p to 720p.
       part 2: IP block implementation and simulation testing.
       part 3: packaging the IP block for board deployment.
-    Hereafter, everything is in reference to part 3.
 # Design Summary
     The design has four main blocks: a frame row buffer, a
     buffer ram interfacer, a lanczos sum module, and the top level
